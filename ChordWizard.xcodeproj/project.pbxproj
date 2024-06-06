@@ -11,6 +11,9 @@
 		ACBA163B2C11B2B900532AB7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBA163A2C11B2B900532AB7 /* ContentView.swift */; };
 		ACBA163D2C11B2BB00532AB7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACBA163C2C11B2BB00532AB7 /* Assets.xcassets */; };
 		ACBA16402C11B2BB00532AB7 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACBA163F2C11B2BB00532AB7 /* Preview Assets.xcassets */; };
+		ACBA16482C11B40800532AB7 /* ChordDiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBA16472C11B40800532AB7 /* ChordDiagramView.swift */; };
+		ACBA164B2C11B75400532AB7 /* FretBoardShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBA164A2C11B75400532AB7 /* FretBoardShape.swift */; };
+		ACBA164D2C11CBDF00532AB7 /* ChordModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBA164C2C11CBDF00532AB7 /* ChordModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +22,10 @@
 		ACBA163A2C11B2B900532AB7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		ACBA163C2C11B2BB00532AB7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		ACBA163F2C11B2BB00532AB7 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		ACBA16462C11B2D800532AB7 /* Tasks.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Tasks.md; sourceTree = "<group>"; };
+		ACBA16472C11B40800532AB7 /* ChordDiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChordDiagramView.swift; sourceTree = "<group>"; };
+		ACBA164A2C11B75400532AB7 /* FretBoardShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FretBoardShape.swift; sourceTree = "<group>"; };
+		ACBA164C2C11CBDF00532AB7 /* ChordModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChordModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,6 +60,10 @@
 			children = (
 				ACBA16382C11B2B900532AB7 /* ChordWizardApp.swift */,
 				ACBA163A2C11B2B900532AB7 /* ContentView.swift */,
+				ACBA16472C11B40800532AB7 /* ChordDiagramView.swift */,
+				ACBA164C2C11CBDF00532AB7 /* ChordModel.swift */,
+				ACBA16492C11B73800532AB7 /* Components */,
+				ACBA16462C11B2D800532AB7 /* Tasks.md */,
 				ACBA163C2C11B2BB00532AB7 /* Assets.xcassets */,
 				ACBA163E2C11B2BB00532AB7 /* Preview Content */,
 			);
@@ -65,6 +76,14 @@
 				ACBA163F2C11B2BB00532AB7 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		ACBA16492C11B73800532AB7 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				ACBA164A2C11B75400532AB7 /* FretBoardShape.swift */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -137,6 +156,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ACBA16482C11B40800532AB7 /* ChordDiagramView.swift in Sources */,
+				ACBA164D2C11CBDF00532AB7 /* ChordModel.swift in Sources */,
+				ACBA164B2C11B75400532AB7 /* FretBoardShape.swift in Sources */,
 				ACBA163B2C11B2B900532AB7 /* ContentView.swift in Sources */,
 				ACBA16392C11B2B900532AB7 /* ChordWizardApp.swift in Sources */,
 			);
