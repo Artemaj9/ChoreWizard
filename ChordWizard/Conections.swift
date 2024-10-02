@@ -1,0 +1,64 @@
+//
+//  Conections.swift
+//  ChordWizard
+//
+//  Created by Artem on 20.07.2024.
+//
+
+import SwiftUI
+
+struct Conections: View {
+    @StateObject var chordAnalyzer = ChordAnalyzer(
+      initialChords: [ChordModel(name: "Cmaj7", chordArray: [-1, 3, 5, 4, 5, -1], chordType: .maj, extensionType: .seven)],
+        secondChords: [ChordModel(name: "Am7", chordArray: [-1, 0, 2, 2, 1, 0], chordType: .min, extensionType: .seven)]
+    )
+    var body: some View {
+        ScrollView {
+            LazyVStack(spacing: 0) {
+                ForEach (chordAnalyzer.coolConections.indices, id: \.self) { index in
+                    VStack {
+                        ChordDiagramView(
+                            chordModel: chordAnalyzer.coolConections[index].0,
+                            size: CGSize(width: 150, height: 150),
+                            minDraw: 150
+                        )
+                        HStack {
+                            Image(systemName: "arrowshape.forward")
+                                .resizable()
+                                .frame(width: 50, height: 30)
+                                .rotationEffect(.degrees(90))
+                            Text("Connection: \(chordAnalyzer.coolConections[index].2)")
+                        }
+                        ChordDiagramView(
+                            chordModel: chordAnalyzer.coolConections[index].1,
+                            size: CGSize(width: 150, height: 150),
+                            minDraw: 150
+                        )
+                    }
+                }
+            }
+//            .background {
+//                Color.clear.onAppear(perform: {
+//                    for i in 0..<chordAnalyzer.coolConection chordAnalyzer.coolConections.count {
+//                        print(i)
+//                        print(ChordAnalyzer.coolConections)
+//                    }
+//                })
+//            }
+            
+        }
+        .onAppear {
+            chordAnalyzer.analyzeArrays(chordAnalyzer.initialChords, chordAnalyzer.secondChords, criteria: 4)
+            
+//            print("chordAnalyzer.coolConections.count connection 0: \(chordAnalyzer.coolConections.count)")
+    print("chordAnalyzer.coolConections.count connection 0: \(chordAnalyzer.coolConections.count)")
+//            print("chordAnalyzer.coolConections.count: \(chordAnalyzer.coolConections)")
+            }
+      
+            
+        }
+    }
+
+#Preview {
+    Conections()
+}

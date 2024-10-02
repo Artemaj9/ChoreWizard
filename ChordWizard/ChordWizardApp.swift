@@ -11,7 +11,7 @@ import SwiftUI
 struct ChordWizardApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+          ChordDiagramView(chordModel: ChordModel(name: "Dmaj", chordArray: [-1,-1,0,2,2,2], chordType: .maj, extensionType: .seven))
         }
     }
 }

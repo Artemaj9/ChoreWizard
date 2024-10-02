@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		AC803B4C2C4B5FCC00C374F4 /* TableOfChords.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B4B2C4B5FCC00C374F4 /* TableOfChords.swift */; };
+		AC803B4E2C4B624900C374F4 /* ChordAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B4D2C4B624900C374F4 /* ChordAnalyzer.swift */; };
+		AC803B502C4B69A000C374F4 /* Conections.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B4F2C4B69A000C374F4 /* Conections.swift */; };
+		AC803B522C4B802F00C374F4 /* Vocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B512C4B802F00C374F4 /* Vocabulary.swift */; };
 		ACBA16392C11B2B900532AB7 /* ChordWizardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBA16382C11B2B900532AB7 /* ChordWizardApp.swift */; };
 		ACBA163B2C11B2B900532AB7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACBA163A2C11B2B900532AB7 /* ContentView.swift */; };
 		ACBA163D2C11B2BB00532AB7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACBA163C2C11B2BB00532AB7 /* Assets.xcassets */; };
@@ -17,6 +21,10 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		AC803B4B2C4B5FCC00C374F4 /* TableOfChords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableOfChords.swift; sourceTree = "<group>"; };
+		AC803B4D2C4B624900C374F4 /* ChordAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChordAnalyzer.swift; sourceTree = "<group>"; };
+		AC803B4F2C4B69A000C374F4 /* Conections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conections.swift; sourceTree = "<group>"; };
+		AC803B512C4B802F00C374F4 /* Vocabulary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary.swift; sourceTree = "<group>"; };
 		ACBA16352C11B2B900532AB7 /* ChordWizard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChordWizard.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ACBA16382C11B2B900532AB7 /* ChordWizardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChordWizardApp.swift; sourceTree = "<group>"; };
 		ACBA163A2C11B2B900532AB7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -61,7 +69,11 @@
 				ACBA16382C11B2B900532AB7 /* ChordWizardApp.swift */,
 				ACBA163A2C11B2B900532AB7 /* ContentView.swift */,
 				ACBA16472C11B40800532AB7 /* ChordDiagramView.swift */,
+				AC803B4B2C4B5FCC00C374F4 /* TableOfChords.swift */,
+				AC803B4F2C4B69A000C374F4 /* Conections.swift */,
 				ACBA164C2C11CBDF00532AB7 /* ChordModel.swift */,
+				AC803B4D2C4B624900C374F4 /* ChordAnalyzer.swift */,
+				AC803B512C4B802F00C374F4 /* Vocabulary.swift */,
 				ACBA16492C11B73800532AB7 /* Components */,
 				ACBA16462C11B2D800532AB7 /* Tasks.md */,
 				ACBA163C2C11B2BB00532AB7 /* Assets.xcassets */,
@@ -156,10 +168,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AC803B502C4B69A000C374F4 /* Conections.swift in Sources */,
+				AC803B4E2C4B624900C374F4 /* ChordAnalyzer.swift in Sources */,
+				AC803B522C4B802F00C374F4 /* Vocabulary.swift in Sources */,
 				ACBA16482C11B40800532AB7 /* ChordDiagramView.swift in Sources */,
 				ACBA164D2C11CBDF00532AB7 /* ChordModel.swift in Sources */,
 				ACBA164B2C11B75400532AB7 /* FretBoardShape.swift in Sources */,
 				ACBA163B2C11B2B900532AB7 /* ContentView.swift in Sources */,
+				AC803B4C2C4B5FCC00C374F4 /* TableOfChords.swift in Sources */,
 				ACBA16392C11B2B900532AB7 /* ChordWizardApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
