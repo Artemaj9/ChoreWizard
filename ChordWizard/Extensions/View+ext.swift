@@ -1,9 +1,3 @@
-//
-//  View+ext.swift
-//  ChordWizard
-//
-//  Created by Artem on 19.10.2024.
-//
 import SwiftUI
 
 extension View {

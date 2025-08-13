@@ -17,7 +17,7 @@ struct ChordDiagramView: View {
                 .font(.title2)
             FretBoardShape()
                 .stroke()
-                .frame(width: 300, height: 170)
+                .frame(width: 160, height: 100)
                 .background {
                     GeometryReader { geo in
                         Color.clear
@@ -29,8 +29,8 @@ struct ChordDiagramView: View {
                 .overlay(alignment: .bottomLeading) {
                     ForEach(chordModel.chordArray.indices, id: \.self) { string in
                         Circle()
-                            .frame(width: 16)
-                            .offset(x: -8, y: 8)
+                            .frame(width: 12)
+                            .offset(x: -6, y: 6)
                             .offset(
                                 x: CGFloat(chordModel.chordArray[string] > 0 ?  chordModel.chordArray.map { $0 - minFret + 1 * multiplyer } [string]
                                            :
@@ -47,11 +47,11 @@ struct ChordDiagramView: View {
       
                     Text("\(minFret)")
                         .font(.title2)
-                        .offset(x: size.width/12 - 12 + (minDraw - 1) * size.width/6, y: size.height/5 + 2)
+                        .offset(x: size.width/12 - 12 + (minDraw - 1) * size.width/6, y: size.height/5 + 8)
                     
                     Text("\(max( chordModel.chordArray.filter { $0 > 0 }.min() ?? 0, 1) + 4 -  multiplyer + 1) ")
                         .font(.title2)
-                        .offset(x: size.width/12 - 4 + size.width/6 * 4 , y: size.height/5)
+                        .offset(x: size.width/12 - 4 + size.width/6 * 4 , y: size.height/5 + 8)
                     
                 }
                 .overlay (alignment: .bottomLeading) {
@@ -78,7 +78,7 @@ struct ChordDiagramView: View {
                     }
                 }
         }
-        .padding(70)
+        .padding(.leading, 24)
         .onAppear {
             minFret =  chordModel.chordArray.filter { $0 > 0 }.min()!
             maxFret =  chordModel.chordArray.filter { $0 > 0 }.max()!

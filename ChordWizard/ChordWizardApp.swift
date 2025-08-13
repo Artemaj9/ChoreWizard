@@ -11,7 +11,7 @@ import SwiftUI
 struct ChordWizardApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+          ModernConnections()
         }
     }
 }

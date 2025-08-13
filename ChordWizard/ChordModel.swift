@@ -26,6 +26,7 @@ enum ExtensionType {
 
 enum ChordSystem {
     case mainSept,
+         mainnon,
          drop2,
          drop3,
          drop4,
@@ -38,6 +39,7 @@ enum ChordSystem {
          s5r9,
          r579,
          r273,
+         r275,
          triad,
          drop2triad,
          drop3triad

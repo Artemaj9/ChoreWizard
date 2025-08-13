@@ -8,6 +8,8 @@ class ChordAnalyzer: ObservableObject {
   var vmcm7 = [ChordModel]()
   var g7 = [ChordModel]()
   var dm7 = [ChordModel]()
+  var firstChordContainer = [ChordModel]()
+  var secondChordContainer = [ChordModel]()
  // var initialChords = [ChordModel]()
  // var secondChords = [ChordModel]()
   //var thirdChords = [ChordModel]()
@@ -33,6 +35,7 @@ class ChordAnalyzer: ObservableObject {
       }
     }
     coolConections = resultConections
+    print("Count: \(coolConections.count)")
   }
   
   func analyzeArrays(_ initialChords: [ChordModel], _ secondChords: [ChordModel], _ thirdChords: [ChordModel], _ isCenterSound: Bool = false, criteria: Int) {
@@ -95,7 +98,13 @@ class ChordAnalyzer: ObservableObject {
         if index <= 3 {
           summ += index * 5 + note
         } else {
-          summ += (index - 3) * 4 + 3 * 5 + note
+          if index == 4 {
+            // струна 2 это 19
+            // струна 1 это 24
+            summ += 19 + note
+          } else if index == 5 {
+            summ += 24 + note
+          }
         }
       }
     }
