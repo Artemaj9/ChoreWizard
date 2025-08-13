@@ -29,7 +29,6 @@ struct TableOfChords: View {
                 ) {
                     ForEach(0..<20) { index in
                       ChordDiagramView(chordModel: ChordModel(name: "Am11", chordArray: [-1,7,10,7,10,7], chordType: .min, extensionType: .eleven))
-                           // .frame(height: 150)
                     }
                 }
                 

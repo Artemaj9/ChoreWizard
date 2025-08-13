@@ -12,13 +12,15 @@ struct ContentView: View {
     var body: some View {
       VStack {
         
-        
-        chord
-        let renderer = ImageRenderer(content: chord)
-            if let uiImage = renderer.uiImage {
-                let image = Image(uiImage: uiImage)
-                ShareLink(item: image, preview: SharePreview("Heart", image: image))
-            }
+       // Conections()
+          chord
+//
+//        chord
+//        let renderer = ImageRenderer(content: chord)
+//            if let uiImage = renderer.uiImage {
+//                let image = Image(uiImage: uiImage)
+//                ShareLink(item: image, preview: SharePreview("Heart", image: image))
+//            }
       }
         .padding()
         .onAppear {

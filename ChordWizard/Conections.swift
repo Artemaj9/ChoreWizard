@@ -12,6 +12,8 @@ struct Conections: View {
       initialChords: [ChordModel(name: "Cmaj7", chordArray: [-1, 3, 5, 4, 5, -1], chordType: .maj, extensionType: .seven)],
         secondChords: [ChordModel(name: "Am7", chordArray: [-1, 0, 2, 2, 1, 0], chordType: .min, extensionType: .seven)]
     )
+  
+  @StateObject var chordGenerator = ChordGenerator()
     var body: some View {
         ScrollView {
             LazyVStack(spacing: 0) {
@@ -48,17 +50,23 @@ struct Conections: View {
             
         }
         .onAppear {
-            chordAnalyzer.analyzeArrays(chordAnalyzer.initialChords, chordAnalyzer.secondChords, criteria: 4)
-            
-//            print("chordAnalyzer.coolConections.count connection 0: \(chordAnalyzer.coolConections.count)")
-    print("chordAnalyzer.coolConections.count connection 0: \(chordAnalyzer.coolConections.count)")
+          chordAnalyzer.analyzeArrays(chordAnalyzer.dm7, chordAnalyzer.g7, criteria: 4)
+          print("Cool connections count: \(chordAnalyzer.coolConections.count)")
+          
+        }
+          
+          
+//            chordAnalyzer.analyzeArrays(chordAnalyzer.initialChords, chordAnalyzer.secondChords, criteria: 4)
+//            
+////            print("chordAnalyzer.coolConections.count connection 0: \(chordAnalyzer.coolConections.count)")
+//    print("chordAnalyzer.coolConections.count connection 0: \(chordAnalyzer.coolConections.count)")
 //            print("chordAnalyzer.coolConections.count: \(chordAnalyzer.coolConections)")
             }
       
             
         }
-    }
 
 #Preview {
     Conections()
 }
+

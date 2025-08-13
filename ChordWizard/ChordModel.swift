@@ -1,10 +1,19 @@
 import Foundation
 
-struct ChordModel {
+struct ChordModel: Identifiable, Equatable, Hashable {
     let name: String?
     let chordArray: [Int]
-    let chordType: ChordType
-    let extensionType: ExtensionType
+    var chordType: ChordType? = .maj
+    var extensionType: ExtensionType? = .seven
+    var chordSystem: ChordSystem? = nil
+    var id = UUID()
+  
+  static func == (lhs: Self, rhs: Self) -> Bool {
+    lhs.name == rhs.name &&
+    lhs.chordArray == rhs.chordArray &&
+    lhs.chordType == rhs.chordType &&
+    lhs.extensionType == rhs.extensionType
+  }
 }
 
 enum ChordType {
@@ -13,4 +22,23 @@ enum ChordType {
 
 enum ExtensionType {
   case non, seven, nine, eleven, thirteen
+}
+
+enum ChordSystem {
+    case mainSept,
+         drop2,
+         drop3,
+         drop4,
+         drop24,
+         drop34,
+         drop23,
+         drop234,
+         doubleDrop2Drop3,
+         r379,
+         s5r9,
+         r579,
+         r273,
+         triad,
+         drop2triad,
+         drop3triad
 }
