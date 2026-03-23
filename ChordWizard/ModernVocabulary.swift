@@ -124,3 +124,5 @@ ChordModel(name: "Cmaj9", chordArray: [10, 10, 10, -1, 12, -1], chordType: .maj,
 ChordModel(name: "Cmaj9", chordArray: [3, 2, 0, -1, 1, -1], chordType: .maj, extensionType: .nine, chordSystem: .r275),
 ChordModel(name: "Cmaj9", chordArray: [7, 3, 5, -1, 3, -1, -1], chordType: .maj, extensionType: .nine, chordSystem: .r275)
 ]
+
+let modernMaj = maj9r275 + maj9r579 + maj9main + maj9r379

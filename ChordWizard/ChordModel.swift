@@ -42,5 +42,8 @@ enum ChordSystem {
          r275,
          triad,
          drop2triad,
-         drop3triad
+         drop3triad,
+         openstring
 }
+
+// все аккорды без открытых струн свести к одному, например A.

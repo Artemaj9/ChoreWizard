@@ -7,7 +7,7 @@ struct ModernConnections: View {
   )
   
   @StateObject var chordGenerator = ChordGenerator()
-  @State var criteria = 4
+  @State var criteria = 3
   var body: some View {
     VStack {
       HStack {
@@ -21,6 +21,7 @@ struct ModernConnections: View {
           Text("-")
             .font(.title)
         }
+        
       //  .padding(.trailing)
     
         
@@ -61,14 +62,14 @@ struct ModernConnections: View {
                 minDraw: 150
               )
             }
-            .overlay(alignment: .center) {
-                              Text(" \(chordAnalyzer.coolConections[index].2)")
-                
-                .offset(x: 10, y: 16)
-                .font(.body)
-                .foregroundStyle(.green)
-                          //  }
-            }
+//            .overlay(alignment: .center) {
+//                              Text(" \(chordAnalyzer.coolConections[index].2)")
+//                
+//                .offset(x: 10, y: 16)
+//                .font(.body)
+//                .foregroundStyle(.green)
+//                          //  }
+//            }
             .padding(.vertical)
           }
           Color.clear.frame(height: 200)
@@ -97,7 +98,7 @@ struct ModernConnections: View {
   }
   
   func analyzeChords() {
-    chordAnalyzer.analyzeArrays(maj9r379, chordGenerator.generateCord(step: 5, initialChords: maj9main, name: "Fmaj7"), criteria: criteria)
+    chordAnalyzer.analyzeArrays(modernMaj, chordGenerator.generateCord(step: 10, initialChords: modernMaj, name: "Bbmaj9"), criteria: criteria)
   }
 }
 
