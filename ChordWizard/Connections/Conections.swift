@@ -1,9 +1,3 @@
-//
-//  Conections.swift
-//  ChordWizard
-//
-//  Created by Artem on 20.07.2024.
-//
 
 import SwiftUI
 
@@ -30,6 +24,7 @@ struct Conections: View {
                                 .frame(width: 50, height: 30)
                                 .rotationEffect(.degrees(90))
                             Text("Connection: \(chordAnalyzer.coolConections[index].2)")
+                                .offset(x: 100, y: 10)
                         }
                         ChordDiagramView(
                             chordModel: chordAnalyzer.coolConections[index].1,
@@ -37,6 +32,7 @@ struct Conections: View {
                             minDraw: 150
                         )
                     }
+                    .padding()
                 }
             }
 //            .background {

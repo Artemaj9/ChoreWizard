@@ -1,9 +1,3 @@
-//
-//  TableOfChords.swift
-//  ChordWizard
-//
-//  Created by Artem on 20.07.2024.
-//
 
 import SwiftUI
 

@@ -6,6 +6,7 @@ struct ChordModel: Identifiable, Equatable, Hashable {
     var chordType: ChordType? = .maj
     var extensionType: ExtensionType? = .seven
     var chordSystem: ChordSystem? = nil
+    var source: String? = nil
     var id = UUID()
   
   static func == (lhs: Self, rhs: Self) -> Bool {
@@ -35,6 +36,9 @@ enum ChordSystem {
          drop23,
          drop234,
          doubleDrop2Drop3,
+         doubleDrop2Drop4,
+         doubleDrop2Drop3Drop4,
+         doubleDrop2,
          r379,
          s5r9,
          r579,

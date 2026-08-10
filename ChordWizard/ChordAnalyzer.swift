@@ -10,10 +10,6 @@ class ChordAnalyzer: ObservableObject {
   var dm7 = [ChordModel]()
   var firstChordContainer = [ChordModel]()
   var secondChordContainer = [ChordModel]()
- // var initialChords = [ChordModel]()
- // var secondChords = [ChordModel]()
-  //var thirdChords = [ChordModel]()
-  // var fourphChords = [ChordModel]()
   @Published var coolConections: [(ChordModel,ChordModel, Int)] = []
   @Published var coolConections3: [(ChordModel,ChordModel,ChordModel, Int)] = []
   @Published var coolConections4: [(ChordModel,ChordModel,ChordModel,ChordModel, Int)] = []

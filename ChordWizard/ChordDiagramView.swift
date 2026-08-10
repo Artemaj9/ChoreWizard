@@ -103,7 +103,7 @@ extension Array {
 private let radius: CGFloat = 8
 #Preview {
         ScrollView {
-            VStack {
+            HStack {
                 
                 ChordDiagramView(chordModel : ChordModel(name: "Fmaj7", chordArray: [1,3,3,2,5,5]))
                 ChordDiagramView(chordModel : ChordModel(name: "Gmaj7", chordArray: [0,-1,-1,7,7,3]))

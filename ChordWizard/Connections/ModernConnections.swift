@@ -21,8 +21,7 @@ struct ModernConnections: View {
           Text("-")
             .font(.title)
         }
-        
-      //  .padding(.trailing)
+
     
         
         Text("\(criteria)")

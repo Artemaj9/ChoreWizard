@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		AC536CA62E4CF83A000A2911 /* ModernVocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC536CA52E4CF83A000A2911 /* ModernVocabulary.swift */; };
+		AC7224022F71DE8400714420 /* SuperExtendedVocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC7224012F71DE8400714420 /* SuperExtendedVocabulary.swift */; };
 		AC803B4C2C4B5FCC00C374F4 /* TableOfChords.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B4B2C4B5FCC00C374F4 /* TableOfChords.swift */; };
 		AC803B4E2C4B624900C374F4 /* ChordAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B4D2C4B624900C374F4 /* ChordAnalyzer.swift */; };
 		AC803B522C4B802F00C374F4 /* Vocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC803B512C4B802F00C374F4 /* Vocabulary.swift */; };
@@ -22,6 +23,7 @@
 
 /* Begin PBXFileReference section */
 		AC536CA52E4CF83A000A2911 /* ModernVocabulary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModernVocabulary.swift; sourceTree = "<group>"; };
+		AC7224012F71DE8400714420 /* SuperExtendedVocabulary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuperExtendedVocabulary.swift; sourceTree = "<group>"; };
 		AC803B4B2C4B5FCC00C374F4 /* TableOfChords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TableOfChords.swift; sourceTree = "<group>"; };
 		AC803B4D2C4B624900C374F4 /* ChordAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChordAnalyzer.swift; sourceTree = "<group>"; };
 		AC803B512C4B802F00C374F4 /* Vocabulary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vocabulary.swift; sourceTree = "<group>"; };
@@ -40,6 +42,7 @@
 		AC536CAA2E4D07EB000A2911 /* Extensions */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Extensions; sourceTree = "<group>"; };
 		AC536CAD2E4D07F0000A2911 /* Components */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Components; sourceTree = "<group>"; };
 		AC536CAF2E4D0818000A2911 /* Connections */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Connections; sourceTree = "<group>"; };
+		ACDF0E1A2E4D090000000001 /* PDFExport */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = PDFExport; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,8 +85,10 @@
 				ACF17FF82CAD5F0A00A07615 /* ChordGenerator.swift */,
 				AC803B512C4B802F00C374F4 /* Vocabulary.swift */,
 				AC536CA52E4CF83A000A2911 /* ModernVocabulary.swift */,
+				AC7224012F71DE8400714420 /* SuperExtendedVocabulary.swift */,
 				AC536CAA2E4D07EB000A2911 /* Extensions */,
 				AC536CAD2E4D07F0000A2911 /* Components */,
+				ACDF0E1A2E4D090000000001 /* PDFExport */,
 				ACBA16462C11B2D800532AB7 /* Tasks.md */,
 				ACBA163C2C11B2BB00532AB7 /* Assets.xcassets */,
 				ACBA163E2C11B2BB00532AB7 /* Preview Content */,
@@ -118,6 +123,7 @@
 				AC536CAA2E4D07EB000A2911 /* Extensions */,
 				AC536CAD2E4D07F0000A2911 /* Components */,
 				AC536CAF2E4D0818000A2911 /* Connections */,
+				ACDF0E1A2E4D090000000001 /* PDFExport */,
 			);
 			name = ChordWizard;
 			productName = ChordWizard;
@@ -174,6 +180,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AC7224022F71DE8400714420 /* SuperExtendedVocabulary.swift in Sources */,
 				AC803B4E2C4B624900C374F4 /* ChordAnalyzer.swift in Sources */,
 				ACF17FF92CAD5F0A00A07615 /* ChordGenerator.swift in Sources */,
 				AC803B522C4B802F00C374F4 /* Vocabulary.swift in Sources */,
